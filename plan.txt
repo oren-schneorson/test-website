@@ -1,0 +1,23 @@
+### 1. The Local Bridge (The Backend)
+Since a standard webpage can't "see" your folders, you’ll create a tiny server (using Node.js or Python) that acts as a middleman. 
+*   **The Scanner:** The server looks at a specific folder you designate on your hard drive.
+*   **The List:** It generates a list of every file ending in `.jpg`, `.png`, or `.webp`.
+*   **The Messenger:** It creates a simple web address (an API) that sends that list of names to the website when asked.
+
+### 2. The Display (The Frontend)
+This is the part you actually see in your browser.
+*   **The Request:** As soon as the page loads, it "asks" the bridge for that list of images.
+*   **The Builder:** For every filename it receives, it automatically creates an image tag on the screen.
+*   **The Layout:** Using CSS, these images are forced into a clean, masonry-style grid so they don't just stack in one long, messy line.
+
+### 3. The Interaction
+*   **The Refresh:** A button that tells the bridge to re-scan the folder (in case you dropped a new photo in there while the site was open).
+*   **The Viewer:** A feature where clicking a thumbnail pops the image up in full size so you can actually see the details.
+
+### The "No-Code" Alternative
+If you want to skip the server/backend entirely, the plan changes to a **"Folder Uploader"** logic:
+*   You put a "Select Folder" button on the site.
+*   When you pick your local folder, the browser temporarily "memorizes" those files in its local cache.
+*   The site displays them immediately, but they vanish if you refresh the page."
+
+
